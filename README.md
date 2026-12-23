@@ -5,6 +5,7 @@
 <div align="center">
   <strong>Thoughtful testing. Trustworthy data. Better product experiences.</strong>
   <br /><br />
+  <a href="https://nhocsukiem.github.io/nhocsukiem/">Portfolio website</a> ·
   <a href="https://tham-uyen.vercel.app/">Personal project</a> ·
   <a href="mailto:hoanglam91.hvn@gmail.com">Get in touch</a>
 </div>
