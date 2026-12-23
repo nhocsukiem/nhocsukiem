@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Ngo Phan Hoang Lam — Software QA Engineer</title>
+  <desc id="desc">Off-white and blue banner with Lam's name and professional title.</desc>
+  <rect width="1200" height="350" fill="#f7f6f2"/>
+  <circle cx="1152" cy="-12" r="230" fill="#093be8"/>
+  <path d="M0 299H1200" stroke="#121212" stroke-width="2"/>
+  <path d="M55 53H187" stroke="#093be8" stroke-width="9"/>
+  <text x="52" y="145" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="900" letter-spacing="-3">NGO PHAN</text>
+  <text x="52" y="220" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="900" letter-spacing="-3">HOANG LAM<tspan fill="#093be8">.</tspan></text>
+  <text x="55" y="269" fill="#343434" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="4">SOFTWARE QA ENGINEER</text>
+  <text x="55" y="326" fill="#343434" font-family="Arial, Helvetica, sans-serif" font-size="15">QUALITY ASSURANCE  /  WEB · MOBILE · API · DATA</text>
+  <path d="M1028 251h87m-15-15 15 15-15 15" fill="none" stroke="#093be8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
